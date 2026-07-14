@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="static/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="static/css/styling.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar bg-primary-subtle" navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">MiraTech</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Services">Services</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- carousel-->
+<div id="mycarousel" class="carousel slide">
+    <!--indicators-->
+    <div class="carousel-indicators">
+        <button type="button"
+        data-bs-target="#mycarousel" data-bs-slide-to="0" class="active">
+        </button>
+    <button type="button"
+        data-bs-target="#mycarousel" data-bs-slide-to="1">
+        </button>
+    <button type="button"
+        data-bs-target="#mycarousel" data-bs-slide-to="2">
+        </button>
+
+    </div>
+
+<!--slides-->
+<div class="carousel-inner">
+    <div class="carousel-item active">
+        <img src="static/images/tech.jpg" class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+<img src="static/images/tech2.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="static/images/tech3.jpg" class="d-block w-100">
+</div>
+</div>
+
+<!--previous button-->
+<button class="carousel-control-prev" type="button"
+data-bs-target="#mycarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<!--next button-->
+<button class="carousel-control-next" type="button"
+data-bs-target="#mycarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</div>
+
+<div class="container my-5" id="about">
+<h2 class="text-center text-danger fw-bold">About us</h2>
+<!--row-->
+<div class="row">
+    <!--column 1-->
+    <div class="col-md-6">
+<h3 class="text-success">Who we are</h3>
+<p>We are lorem ipsum dolor sit amet, consectetur adipisicing elit. Laudantium blanditiis earum ipsam sequi necessitatibus reprehenderit, commodi deserunt rerum cum. Unde officia quis animi sequi placeat obcaecati voluptas laborum ut soluta!</p>
+    </div>
+
+<!--services section-->
+<div class="container my-3" id="services">
+<h2 class="text-center text-danger">Our services</h2>
+
+<!--row-->
+<div class="row">
+<!--column1-->
+<div class="col-md-4">
+<img src="static/images/">
+<!--card-->
+<div class="card shadow">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!--column 2-->
+<div class="col-md-4">
+<!--card-->
+<div class="card">
+    <img src="static/images/dev.jpg">
+    <div class="card-body">
+<h5 class="card-title">Software Development</h5>
+<p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero praesentium eligendi ipsum, blanditiis dolor hic atque quisquam repudiandae, delectus corrupti at accusantium. Corporis id deleniti atque non! Rem, iste enim.</p>
+</div>
+</div>
+        </div>
+    </div>
+</div>
+
+<!--column3-->
+<div class="col-md-4">
+<!--card-->
+<div class="card">
+<img src="static/images/ai.jpg"
+<div class="card-body">
+<h5 class="card-title">Artificial Intelligence</h5>
+<p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero praesentium eligendi ipsum, blanditiis dolor hic atque quisquam repudiandae, delectus corrupti at accusantium. Corporis id deleniti atque non! Rem, iste enim.</p>
+</div>
+
+</div>
+</div>
+
+<!--footer-->
+<footer class="bg-success text-white">
+
+<div class="container"></div>
+
+<!--row-->
+<div class="row">
+
+<!--column1-->
+<div class="col-md-4">
+  <!--company info-->
+  <h5 class="fw-bold">MiraTech</h5>
+
+</div>
+<!--column2-->
+<div class="col-md-4">
+  <h5 class="fw-bold">Quick links</h5>
+  <ul class="list-unstyled">
+<li><a href="index.html" class="text-decoration-none text-white">Home</a></li>
+<li><a href="#about" class="text-decoration-none text-white">About</a></li>
+<li><a href="#services" class="text-decoration-none text-white">Services</a></li>
+<li ><a href="contact.html" class="text-decoration-none text-white">Contact</a></li>
+  </ul>
+
+</div>
+
+<!--column3-->
+<div class="col-md-4">
+<h5 class="fw-bold">Contact us</h5>
+
+<a href="https://facebook.com/" class="text-white"></a>
+<i class="bi bi-facebook fs-4"></i>
+
+<a href="https://x.com/" class="text-white"></a>
+<i class="bi bi-twitter fs-4"></i>
+
+<a href="https://linkedin.com/" class="text-white"></a>
+<i class="bi bi-linkedin fs-4"></i>
+
+<a href="https://instagram.com/" class="text-white"></a>
+<i class="bi bi-instagram fs-4"></i>
+
+<a href="#" class="text-white fs-4"></a>
+<p><i class="bi bi-telephone"></i>0739854201</p>
+<p><i class="bi bi-envelope"></i>miratech@gmail.com</p>
+<p><i class="bi bi-geo-alt"></i>Lavington, Nairobi</p>
+
+</div>
+
+</div>
+<hr>
+<div class="text-center p-3">
+<p>&copy; MiraTech Technologies</p>
+
+</div>
+
+</footer>
+
+<script src="static/bootstrap/js/bootstrap.min.js"></script>
+</body>
+</html>

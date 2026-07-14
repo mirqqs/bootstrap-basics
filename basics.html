@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Basics</title>
+    <link rel="stylesheet" href="static/bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <h1 class="text-danger text-center bg-primary-subtle">Welcome to my site</h1>
+    <p class="text-warning">A paragraph with yellow color text.</p>
+    <p class="text-primary">A paragraph with blue color text.</p>
+    <p class="text-danger">A paragraph with red color text.</p>
+
+    <h2 class="bg-info">Background Colors</h2>
+    <p class="bg-warning">A paragraph with a yellow background.</p>
+    <p class="bg-danger">A paragraph with a red background.</p>
+
+    <h2 class="bg-success">Buttons</h2>
+    <button class="btn btn-danger">Click me</button>
+    <button class="btn btn-primary">Blue button</button>
+    <button class="btn btn-warning">Yellow button</button>
+    <button class="btn btn-info btn-sm">Info button</button>
+
+    <h2 class="text-success">Outline buttons</h2>
+    <button class="btn btn-outline-danger">Outline button</button>
+    <button class="btn btn-outline-primary">Primary outline button</button>
+
+<h2 class="text-success bg-info text-center">Alerts</h2>
+<button class="btn btn-danger" onclick="alert('You clicked a button!')">Click me</button>
+
+<button class="btn btn-primary" onclick="displayAlert()">Show/Hide alert</button>
+
+<div id="myalert" class="alert alert-success d-none" role="alert">
+    A simple bootstrap alert.
+</div>
+
+<script src="static/bootstrap/js/bootstrap.min.js"></script>
+<script src="static/js/script.js"></script>
+
+</body>
+</html>
